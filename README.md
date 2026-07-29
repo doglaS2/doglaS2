@@ -1,34 +1,33 @@
 # Hi, I'm Doug 👋
 
-I'm a Software Engineering undergraduate at **UNIPAMPA** and an IT Technician from **IFar**.
+I'm an **AI & Software Engineer** and Software Engineering undergraduate at **UNIPAMPA** (IT Technician from **IFar**).
 
-## 📊 Data Engineering Focus
+I specialize in architecting **autonomous agent systems**, **production-grade LLM pipelines**, and **high-performance distributed backends**. My work bridges the gap between state-of-the-art Generative AI and resilient software engineering.
 
-My main focus is on **Data Engineering**, working with tools and technologies such as:
+---
 
-* **Apache Kafka**
-* **Apache Airflow**
-* **Apache Spark**
-* **Python**
-* **MongoDB**
-* **Django**
-* **SQL**
-* **Docker**
+## 🤖 AI & Agentic Systems Focus
 
-I enjoy building **data pipelines** that are **scalable**, **reliable**, and **easy to maintain** — combining **batch** and **real-time** processing to enable better decisions through data.
+My core focus is on building production-ready AI infrastructure and agentic workflows:
 
-## 💻 Software Development Experience
+* **Agent Orchestration**: Multi-agent pipelines using **LangGraph**, **LangChain**, and **Claude Agent SDK**.
+* **Multi-LLM Architectures**: Dynamic routing & automated fallback mechanisms across **Claude**, **GPT-4**, **DeepSeek**, and **Gemini** (optimized for cost, latency, and capacity).
+* **RAG & Semantic Search**: Vector storage with **pgvector (Supabase)**, document processing via **Docling**, and context injection.
+* **AI Governance & Evals**: Automated quality gates using **LLM-as-a-judge**, token-based dynamic billing (**FinOps**), and observability with **Prometheus** & **Sentry**.
 
-Although my primary interest is in data, I also have experience in software development using:
+---
 
-* **PHP**
-* **Java**
-* **JavaScript**
-* **React**
-* **Vue**
-* **TailwindCSS**
+## ⚡ Backend & Systems Architecture
 
-This background helps me bridge the gap between data platforms and product engineering when needed.
+Building scalable, asynchronous infrastructure for real-time systems:
+
+* **Core Stack**: Python, FastAPI, TypeScript, Node.js, React.
+* **Messaging & Async Processing**: High-throughput queues with **BullMQ**, WebRTC/Voice, and Factory Pattern adapters.
+* **Infrastructure & Cloud**: Supabase (PostgreSQL), Edge Functions (Deno), **Docker**, and **Coolify** deployments.
+
+---
+
+📫 Open for tech discussions, knowledge sharing, and high-impact engineering challenges in AI and distributed systems!
 
 ---
 
