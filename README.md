@@ -13,8 +13,8 @@ I build LLM agents and the backends that keep them running: routing between mode
 - **Multi-LLM routing:** picking a model per request, with fallback by cost, latency and capacity.
 - **RAG and semantic search:** embeddings on pgvector, with documents ingested through Docling.
 - **Evals:** LLM-as-a-judge tests in CI that block a deploy when answer quality drops.
-- **NLP:** BERT models with Hugging Face Transformers and PyTorch.
-- **Backend and cloud:** FastAPI and Node.js microservices, BullMQ queues with retries and dead-letter handling, AWS ECS and EKS, monitored with Grafana, Prometheus and Sentry.
+- **NLP:** BERT models in production with Hugging Face Transformers and PyTorch.
+- **Backend and cloud:** FastAPI and Node.js microservices, BullMQ queues with retries and dead-letter handling, ephemeral environments on AWS ECS and EKS, monitored with Grafana, Prometheus and Sentry.
 
 ## Experience
 
