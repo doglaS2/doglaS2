@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Douglas Siqueira, AI and Software Engineer. Animated diagram: a request is routed to a model that times out, falls back to a second model, and passes evals before shipping.">
+  <img src="assets/header-light.svg" width="100%" alt="Douglas Siqueira, AI and Software Engineer. Animated diagram: inside an ephemeral environment, an agent gathers context, falls back when a model times out, retries when evals fail, then ships.">
 </picture>
 
 I build LLM agents and the backends that keep them running: routing between models, retrieval, message queues, evals and the cloud infrastructure underneath. I'm based in Rio Grande do Sul, Brazil, and I'm studying Software Engineering at **UNIPAMPA**.
@@ -30,20 +30,11 @@ FastAPI services with JWT and RBAC, a React interface for geographic (KML) data,
 **Full-stack Developer, Kieling Soluções** · May 2024 to Oct 2024 (contract)<br>
 REST APIs in PHP on MySQL and PostgreSQL, delivered within the five-month contract.
 
-## Selected projects
-
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [faculdoug](https://github.com/doglaS2/faculdoug) | Brings UNIPAMPA's two student portals together: deadlines, attendance, assignments and curriculum on one screen | TypeScript |
-| [Agent-Context-Hub](https://github.com/doglaS2/Agent-Context-Hub) | Hands working context over between AI coding tools, with all data kept on your machine | Python, SQLite |
-| [SADAE](https://github.com/doglaS2/SADAE) | Water utility management: billing, maintenance, support and real-time sensor monitoring | FastAPI, React, PostgreSQL, Redis |
-| [Live-Data-Analytics-Pipeline](https://github.com/doglaS2/Live-Data-Analytics-Pipeline) | Streams events from generation to dashboard | Kafka, Spark, Druid, Metabase |
-
 ## Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,nodejs,fastapi,react,tailwind,deno,php,pytorch,postgres,mysql,supabase,aws,kubernetes,docker,githubactions,grafana,prometheus,sentry&perline=10&theme=dark">
-  <img src="https://skillicons.dev/icons?i=py,ts,nodejs,fastapi,react,tailwind,deno,php,pytorch,postgres,mysql,supabase,aws,kubernetes,docker,githubactions,grafana,prometheus,sentry&perline=10&theme=light" alt="Python, TypeScript, Node.js, FastAPI, React, Tailwind CSS, Deno, PHP, PyTorch, PostgreSQL, MySQL, Supabase, AWS, Kubernetes, Docker, GitHub Actions, Grafana, Prometheus, Sentry">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,fastapi,react,tailwind,deno,pytorch,postgres,mysql,supabase,aws,kubernetes,docker,githubactions,grafana,prometheus,sentry&perline=8&theme=dark">
+  <img src="https://skillicons.dev/icons?i=nodejs,fastapi,react,tailwind,deno,pytorch,postgres,mysql,supabase,aws,kubernetes,docker,githubactions,grafana,prometheus,sentry&perline=8&theme=light" alt="Node.js, FastAPI, React, Tailwind CSS, Deno, PyTorch, PostgreSQL, MySQL, Supabase, AWS, Kubernetes, Docker, GitHub Actions, Grafana, Prometheus, Sentry">
 </picture>
 
 ## Activity

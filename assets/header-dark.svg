@@ -1,29 +1,99 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 280" width="840" height="280" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 440" width="840" height="440" role="img" aria-labelledby="t d">
 <title id="t">Douglas Siqueira, AI and Software Engineer</title>
-<desc id="d">A request reaches a router. The first model times out, the router falls back to a second model, and the answer passes the evals before it ships.</desc>
-<style>
-text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#f0f6fc}
+<desc id="d">An ephemeral environment starts with three models. BERT classifies a request and an agent gathers context from pgvector and tools. Model a times out, model b answers but fails the evals, and the retry on model c passes and ships. The environment is then torn down.</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#f0f6fc}
 .m,.s{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;text-anchor:middle}
-.s{font-size:12px}
-.n{fill:#161b22;stroke:#30363d;stroke-width:1.5}
-.w{fill:none;stroke:#30363d;stroke-width:1.5}
-.k{fill:none;stroke:#2dd4bf;stroke-width:3;stroke-dasharray:24 200;stroke-dashoffset:24}
-.bad .n,.good .n,.gate .n,.t1,.t2,.done{animation:8s linear infinite}
-.t1{fill:#ff7b72;opacity:0;animation-name:t1} .t2{fill:#2dd4bf;opacity:0;animation-name:t2}
-.bad .n{animation-name:bad} .good .n{animation-name:good} .gate .n{animation-name:gate}
-.done{opacity:0;animation-name:done}
-@keyframes bad{0%,20%{stroke:#30363d}22%,88%{stroke:#ff7b72}96%,100%{stroke:#30363d}}
-@keyframes t1{0%,20%{opacity:0}22%,88%{opacity:1}96%,100%{opacity:0}}
-@keyframes t2{0%,30%{opacity:0}33%,88%{opacity:1}96%,100%{opacity:0}}
-@keyframes good{0%,42%{stroke:#30363d}44%,88%{stroke:#2dd4bf}96%,100%{stroke:#30363d}}
-@keyframes gate{0%,59%{stroke:#30363d}61%,88%{stroke:#2dd4bf}96%,100%{stroke:#30363d}}
-@keyframes done{0%,73%{opacity:0}76%,88%{opacity:1}96%,100%{opacity:0}}
-@keyframes k1{0%,2%{stroke-dashoffset:24}10%,100%{stroke-dashoffset:-100}}@keyframes ka{0%,10%{stroke-dashoffset:24}21%,100%{stroke-dashoffset:-100}}@keyframes kb{0%,32%{stroke-dashoffset:24}43%,100%{stroke-dashoffset:-100}}@keyframes ko{0%,49%{stroke-dashoffset:24}60%,100%{stroke-dashoffset:-100}}@keyframes k5{0%,66%{stroke-dashoffset:24}75%,100%{stroke-dashoffset:-100}}
-.k1{animation:k1 8s linear infinite}.ka{animation:ka 8s linear infinite}.kb{animation:kb 8s linear infinite}.ko{animation:ko 8s linear infinite}.k5{animation:k5 8s linear infinite}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}.t1,.t2,.done{opacity:1}.bad .n{stroke:#ff7b72}.good .n,.gate .n{stroke:#2dd4bf}}
-</style>
-<rect x=".75" y=".75" width="838.5" height="278.5" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
-<text x="32" y="126" font-size="38" font-weight="700" letter-spacing="-.6">Douglas Siqueira</text>
-<text x="33" y="157" font-size="19">AI &amp; Software Engineer</text>
-<text x="33" y="184" font-size="15" style="fill:#9198a1">LLM agents, RAG, BERT and evals</text>
-<path class="w" d="M446 140H482"/><path class="w" d="M546 140C572 140 570 60 596 60"/><path class="w" d="M546 140H596"/><path class="w" d="M546 140C572 140 570 220 596 220"/><path class="w" d="M672 60C696 60 692 140 716 140"/><path class="w" d="M672 140H716"/><path class="w" d="M672 220C696 220 692 140 716 140"/><path class="w" d="M772 140H794"/><path class="k k1" pathLength="100" d="M446 140H482"/><path class="k ka" pathLength="100" d="M546 140C572 140 570 60 596 60"/><path class="k kb" pathLength="100" d="M546 140H596"/><path class="k ko" pathLength="100" d="M672 140H716"/><path class="k k5" pathLength="100" d="M772 140H794"/><g class=""><rect class="n" x="376" y="123" width="70" height="34" rx="8"/><text class="m" x="411.0" y="144.5">request</text></g><g class=""><rect class="n" x="482" y="123" width="64" height="34" rx="8"/><text class="m" x="514.0" y="144.5">router</text></g><g class="bad"><rect class="n" x="596" y="43" width="76" height="34" rx="8"/><text class="m" x="634.0" y="64.5">model a</text></g><g class="good"><rect class="n" x="596" y="123" width="76" height="34" rx="8"/><text class="m" x="634.0" y="144.5">model b</text></g><g class=""><rect class="n" x="596" y="203" width="76" height="34" rx="8"/><text class="m" x="634.0" y="224.5">model c</text></g><g class="gate"><rect class="n" x="716" y="123" width="56" height="34" rx="8"/><text class="m" x="744.0" y="144.5">evals</text></g><text class="s t1" x="634" y="33">timeout</text><text class="s t2" x="634" y="174">fallback</text><circle class="n" cx="808" cy="140" r="14"/><g class="done"><circle cx="808" cy="140" r="14" fill="#2dd4bf"/><path d="M801.5 140.5l4.5 4.5 8.5-9" fill="none" stroke="#04231f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+.s{font-size:12px;fill:#9198a1}.l{text-anchor:start}.r{text-anchor:end;font-size:13px}
+.n{fill:#161b22;stroke:#30363d;stroke-width:1.5}.w{fill:none;stroke:#30363d;stroke-width:1.5}
+.env{fill:none;stroke:#9198a1;stroke-width:1.5;stroke-dasharray:5 5}
+.k{fill:none;stroke:#2dd4bf;stroke-width:3;stroke-dasharray:24 200;stroke-dashoffset:24}.h{opacity:0}
+@keyframes x0{0%{opacity:.25}4%,90%{opacity:1}95%,100%{opacity:.25}}.x0{animation:x0 16s linear infinite}
+@keyframes x1{0%{stroke:#30363d}35%{stroke:#30363d}36%,90%{stroke:#ff7b72}91%{stroke:#30363d}100%{stroke:#30363d}}.x1{animation:x1 16s linear infinite}
+@keyframes x2{0%{stroke:#30363d}44%{stroke:#30363d}45%,51%{stroke:#2dd4bf}52%{stroke:#30363d}100%{stroke:#30363d}}.x2{animation:x2 16s linear infinite}
+@keyframes x3{0%{stroke:#30363d}67%{stroke:#30363d}68%,90%{stroke:#2dd4bf}91%{stroke:#30363d}100%{stroke:#30363d}}.x3{animation:x3 16s linear infinite}
+@keyframes x4{0%,6%{stroke-dashoffset:24}10%,100%{stroke-dashoffset:-100}}.x4{animation:x4 16s linear infinite}
+@keyframes x5{0%,13%{stroke-dashoffset:24}17%,100%{stroke-dashoffset:-100}}.x5{animation:x5 16s linear infinite}
+@keyframes x6{0%,18%{stroke-dashoffset:24}23%,100%{stroke-dashoffset:-100}}.x6{animation:x6 16s linear infinite}
+@keyframes x7{0%,18%{stroke-dashoffset:24}23%,100%{stroke-dashoffset:-100}}.x7{animation:x7 16s linear infinite}
+@keyframes x8{0%,24%{stroke-dashoffset:-100}29%,100%{stroke-dashoffset:24}}.x8{animation:x8 16s linear infinite}
+@keyframes x9{0%,24%{stroke-dashoffset:-100}29%,100%{stroke-dashoffset:24}}.x9{animation:x9 16s linear infinite}
+@keyframes x10{0%,30%{stroke-dashoffset:24}35%,100%{stroke-dashoffset:-100}}.x10{animation:x10 16s linear infinite}
+@keyframes x11{0%,39%{stroke-dashoffset:24}44%,100%{stroke-dashoffset:-100}}.x11{animation:x11 16s linear infinite}
+@keyframes x12{0%,47%{stroke-dashoffset:24}51%,100%{stroke-dashoffset:-100}}.x12{animation:x12 16s linear infinite}
+@keyframes x13{0%,54%{stroke-dashoffset:24}62%,100%{stroke-dashoffset:-100}}.x13{animation:x13 16s linear infinite}
+@keyframes x14{0%,62%{stroke-dashoffset:24}67%,100%{stroke-dashoffset:-100}}.x14{animation:x14 16s linear infinite}
+@keyframes x15{0%,70%{stroke-dashoffset:24}74%,100%{stroke-dashoffset:-100}}.x15{animation:x15 16s linear infinite}
+@keyframes x16{0%,76%{stroke-dashoffset:24}79%,100%{stroke-dashoffset:-100}}.x16{animation:x16 16s linear infinite}
+@keyframes x17{0%{stroke:#30363d}10%{stroke:#30363d}11%,14%{stroke:#2dd4bf}15%{stroke:#30363d}100%{stroke:#30363d}}.x17{animation:x17 16s linear infinite}
+@keyframes x18{0%{stroke:#30363d}17%{stroke:#30363d}18%,30%{stroke:#2dd4bf}31%{stroke:#30363d}37%{stroke:#30363d}38%,40%{stroke:#2dd4bf}41%{stroke:#30363d}61%{stroke:#30363d}62%,63%{stroke:#2dd4bf}64%{stroke:#30363d}100%{stroke:#30363d}}.x18{animation:x18 16s linear infinite}
+@keyframes x19{0%{stroke:#30363d}22%{stroke:#30363d}23%,25%{stroke:#2dd4bf}26%{stroke:#30363d}100%{stroke:#30363d}}.x19{animation:x19 16s linear infinite}
+@keyframes x20{0%{stroke:#30363d}22%{stroke:#30363d}23%,25%{stroke:#2dd4bf}26%{stroke:#30363d}100%{stroke:#30363d}}.x20{animation:x20 16s linear infinite}
+@keyframes x21{0%{stroke:#30363d}51%{stroke:#30363d}52%,55%{stroke:#ff7b72}56%{stroke:#30363d}74%{stroke:#30363d}75%,90%{stroke:#2dd4bf}91%{stroke:#30363d}100%{stroke:#30363d}}.x21{animation:x21 16s linear infinite}
+@keyframes x22{0%,79%{opacity:0}80%,90%{opacity:1}91%,100%{opacity:0}}.x22{animation:x22 16s linear infinite}
+@keyframes x23{0%,35%{opacity:0}36%,90%{opacity:1}91%,100%{opacity:0}}.x23{animation:x23 16s linear infinite}
+@keyframes x24{0%,38%{opacity:0}39%,50%{opacity:1}51%,100%{opacity:0}}.x24{animation:x24 16s linear infinite}
+@keyframes x25{0%,51%{opacity:0}52%,60%{opacity:1}61%,100%{opacity:0}}.x25{animation:x25 16s linear infinite}
+@keyframes x26{0%,74%{opacity:0}75%,90%{opacity:1}91%,100%{opacity:0}}.x26{animation:x26 16s linear infinite}
+@keyframes x27{0%,54%{opacity:0}55%,68%{opacity:1}69%,100%{opacity:0}}.x27{animation:x27 16s linear infinite}
+@keyframes x28{0%,1%{opacity:0}2%,10%{opacity:1}11%,100%{opacity:0}}.x28{animation:x28 16s linear infinite}
+@keyframes x29{0%,10%{opacity:0}11%,17%{opacity:1}18%,100%{opacity:0}}.x29{animation:x29 16s linear infinite}
+@keyframes x30{0%,18%{opacity:0}19%,30%{opacity:1}31%,100%{opacity:0}}.x30{animation:x30 16s linear infinite}
+@keyframes x31{0%,36%{opacity:0}37%,46%{opacity:1}47%,100%{opacity:0}}.x31{animation:x31 16s linear infinite}
+@keyframes x32{0%,51%{opacity:0}52%,61%{opacity:1}62%,100%{opacity:0}}.x32{animation:x32 16s linear infinite}
+@keyframes x33{0%,74%{opacity:0}75%,90%{opacity:1}91%,100%{opacity:0}}.x33{animation:x33 16s linear infinite}
+@keyframes x34{0%,91%{opacity:0}92%,97%{opacity:1}98%,100%{opacity:0}}.x34{animation:x34 16s linear infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.fin{opacity:1}.fr{stroke:#ff7b72}.fa{stroke:#2dd4bf}}</style>
+<rect x=".75" y=".75" width="838.5" height="438.5" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<text x="24" y="62" font-size="36" font-weight="700" letter-spacing="-.6">Douglas Siqueira</text>
+<text x="25" y="90" font-size="18">AI &amp; Software Engineer</text>
+<path class="w" d="M98 265H128"/>
+<path class="w" d="M202 265H232"/>
+<path class="w" d="M254 282V361Q254 375 240 375H218"/>
+<path class="w" d="M254 248V169Q254 155 240 155H202"/>
+<path class="w" d="M306 265C353 265 353 195 400 195"/>
+<path class="w" d="M306 265H400"/>
+<path class="w" d="M306 265C353 265 353 335 400 335"/>
+<path class="w" d="M496 195C548 195 548 265 600 265"/>
+<path class="w" d="M496 265H600"/>
+<path class="w" d="M496 335C548 335 548 265 600 265"/>
+<path class="w" d="M637 282V396Q637 412 621 412H300Q284 412 284 396V282"/>
+<path class="w" d="M674 265H716"/>
+<g class="x0"><rect class="env" x="345" y="145" width="206" height="233" rx="12"/><text class="s l" x="346" y="136">ephemeral env</text>
+<rect class="n x1 fr" x="400" y="178" width="96" height="34" rx="8"/><text class="m" x="448" y="199.5">model a</text>
+<rect class="n x2 " x="400" y="248" width="96" height="34" rx="8"/><text class="m" x="448" y="269.5">model b</text>
+<rect class="n x3 fa" x="400" y="318" width="96" height="34" rx="8"/><text class="m" x="448" y="339.5">model c</text>
+</g>
+<path class="k x4" pathLength="100" d="M98 265H128"/>
+<path class="k x5" pathLength="100" d="M202 265H232"/>
+<path class="k x6" pathLength="100" d="M254 282V361Q254 375 240 375H218"/>
+<path class="k x7" pathLength="100" d="M254 248V169Q254 155 240 155H202"/>
+<path class="k x8" pathLength="100" d="M254 282V361Q254 375 240 375H218"/>
+<path class="k x9" pathLength="100" d="M254 248V169Q254 155 240 155H202"/>
+<path class="k x10" pathLength="100" d="M306 265C353 265 353 195 400 195"/>
+<path class="k x11" pathLength="100" d="M306 265H400"/>
+<path class="k x12" pathLength="100" d="M496 265H600"/>
+<path class="k x13" pathLength="100" d="M637 282V396Q637 412 621 412H300Q284 412 284 396V282" style="stroke-dasharray:6 200"/>
+<path class="k x14" pathLength="100" d="M306 265C353 265 353 335 400 335"/>
+<path class="k x15" pathLength="100" d="M496 335C548 335 548 265 600 265"/>
+<path class="k x16" pathLength="100" d="M674 265H716"/>
+<rect class="n  " x="24" y="248" width="74" height="34" rx="8"/><text class="m" x="61" y="269.5">request</text>
+<rect class="n x17 " x="128" y="248" width="74" height="34" rx="8"/><text class="m" x="165" y="269.5">bert</text>
+<rect class="n x18 " x="232" y="248" width="74" height="34" rx="8"/><text class="m" x="269" y="269.5">agent</text>
+<rect class="n x19 " x="128" y="358" width="90" height="34" rx="8"/><text class="m" x="173" y="379.5">pgvector</text>
+<rect class="n x20 " x="128" y="138" width="74" height="34" rx="8"/><text class="m" x="165" y="159.5">tools</text>
+<rect class="n x21 fa" x="600" y="248" width="74" height="34" rx="8"/><text class="m" x="637" y="269.5">evals</text>
+<rect class="n  " x="716" y="248" width="92" height="34" rx="8"/><text class="m" x="762" y="269.5">ship</text>
+<g class="h x22 fin"><rect x="716" y="248" width="92" height="34" rx="8" fill="#2dd4bf"/><path d="M755 265.5l5 5 9-10" fill="none" stroke="#04231f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text class="s h x23 fin" x="448" y="171" style="fill:#ff7b72">timeout</text>
+<text class="s h x24 " x="448" y="300" style="fill:#2dd4bf">fallback</text>
+<text class="s h x25 " x="637" y="238" style="fill:#ff7b72">fail</text>
+<text class="s h x26 fin" x="637" y="238" style="fill:#2dd4bf">pass</text>
+<text class="s h x27 " x="448" y="404" style="fill:#2dd4bf">retry</text>
+<text class="s r h x28 " x="808" y="60">env up, 3 models ready</text>
+<text class="s r h x29 " x="808" y="60">bert: intent classified</text>
+<text class="s r h x30 " x="808" y="60">fetching context and tools</text>
+<text class="s r h x31 " x="808" y="60">model a timed out, falling back</text>
+<text class="s r h x32 " x="808" y="60">evals failed, retrying</text>
+<text class="s r h x33 fin" x="808" y="60">evals passed, shipped</text>
+<text class="s r h x34 " x="808" y="60">env torn down</text>
+</svg>
