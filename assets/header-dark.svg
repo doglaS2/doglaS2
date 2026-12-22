@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 280" width="840" height="280" role="img" aria-labelledby="t d">
+<title id="t">Douglas Siqueira, AI and Software Engineer</title>
+<desc id="d">A request reaches a router. The first model times out, the router falls back to a second model, and the answer passes the evals before it ships.</desc>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#f0f6fc}
+.m,.s{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;text-anchor:middle}
+.s{font-size:12px}
+.n{fill:#161b22;stroke:#30363d;stroke-width:1.5}
+.w{fill:none;stroke:#30363d;stroke-width:1.5}
+.k{fill:none;stroke:#2dd4bf;stroke-width:3;stroke-dasharray:24 200;stroke-dashoffset:24}
+.bad .n,.good .n,.gate .n,.t1,.t2,.done{animation:8s linear infinite}
+.t1{fill:#ff7b72;opacity:0;animation-name:t1} .t2{fill:#2dd4bf;opacity:0;animation-name:t2}
+.bad .n{animation-name:bad} .good .n{animation-name:good} .gate .n{animation-name:gate}
+.done{opacity:0;animation-name:done}
+@keyframes bad{0%,20%{stroke:#30363d}22%,88%{stroke:#ff7b72}96%,100%{stroke:#30363d}}
+@keyframes t1{0%,20%{opacity:0}22%,88%{opacity:1}96%,100%{opacity:0}}
+@keyframes t2{0%,30%{opacity:0}33%,88%{opacity:1}96%,100%{opacity:0}}
+@keyframes good{0%,42%{stroke:#30363d}44%,88%{stroke:#2dd4bf}96%,100%{stroke:#30363d}}
+@keyframes gate{0%,59%{stroke:#30363d}61%,88%{stroke:#2dd4bf}96%,100%{stroke:#30363d}}
+@keyframes done{0%,73%{opacity:0}76%,88%{opacity:1}96%,100%{opacity:0}}
+@keyframes k1{0%,2%{stroke-dashoffset:24}10%,100%{stroke-dashoffset:-100}}@keyframes ka{0%,10%{stroke-dashoffset:24}21%,100%{stroke-dashoffset:-100}}@keyframes kb{0%,32%{stroke-dashoffset:24}43%,100%{stroke-dashoffset:-100}}@keyframes ko{0%,49%{stroke-dashoffset:24}60%,100%{stroke-dashoffset:-100}}@keyframes k5{0%,66%{stroke-dashoffset:24}75%,100%{stroke-dashoffset:-100}}
+.k1{animation:k1 8s linear infinite}.ka{animation:ka 8s linear infinite}.kb{animation:kb 8s linear infinite}.ko{animation:ko 8s linear infinite}.k5{animation:k5 8s linear infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.t1,.t2,.done{opacity:1}.bad .n{stroke:#ff7b72}.good .n,.gate .n{stroke:#2dd4bf}}
+</style>
+<rect x=".75" y=".75" width="838.5" height="278.5" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<text x="32" y="126" font-size="38" font-weight="700" letter-spacing="-.6">Douglas Siqueira</text>
+<text x="33" y="157" font-size="19">AI &amp; Software Engineer</text>
+<text x="33" y="184" font-size="15" style="fill:#9198a1">LLM agents, RAG, evals and backends</text>
+<path class="w" d="M446 140H482"/><path class="w" d="M546 140C572 140 570 60 596 60"/><path class="w" d="M546 140H596"/><path class="w" d="M546 140C572 140 570 220 596 220"/><path class="w" d="M672 60C696 60 692 140 716 140"/><path class="w" d="M672 140H716"/><path class="w" d="M672 220C696 220 692 140 716 140"/><path class="w" d="M772 140H794"/><path class="k k1" pathLength="100" d="M446 140H482"/><path class="k ka" pathLength="100" d="M546 140C572 140 570 60 596 60"/><path class="k kb" pathLength="100" d="M546 140H596"/><path class="k ko" pathLength="100" d="M672 140H716"/><path class="k k5" pathLength="100" d="M772 140H794"/><g class=""><rect class="n" x="376" y="123" width="70" height="34" rx="8"/><text class="m" x="411.0" y="144.5">request</text></g><g class=""><rect class="n" x="482" y="123" width="64" height="34" rx="8"/><text class="m" x="514.0" y="144.5">router</text></g><g class="bad"><rect class="n" x="596" y="43" width="76" height="34" rx="8"/><text class="m" x="634.0" y="64.5">model a</text></g><g class="good"><rect class="n" x="596" y="123" width="76" height="34" rx="8"/><text class="m" x="634.0" y="144.5">model b</text></g><g class=""><rect class="n" x="596" y="203" width="76" height="34" rx="8"/><text class="m" x="634.0" y="224.5">model c</text></g><g class="gate"><rect class="n" x="716" y="123" width="56" height="34" rx="8"/><text class="m" x="744.0" y="144.5">evals</text></g><text class="s t1" x="634" y="33">timeout</text><text class="s t2" x="634" y="174">fallback</text><circle class="n" cx="808" cy="140" r="14"/><g class="done"><circle cx="808" cy="140" r="14" fill="#2dd4bf"/><path d="M801.5 140.5l4.5 4.5 8.5-9" fill="none" stroke="#04231f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
