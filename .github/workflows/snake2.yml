@@ -4,31 +4,33 @@ name: Generate Snake Game
 on:
   schedule:
     # Roda todos os dias à meia-noite (Horário UTC)
-    - cron: "0 0 * * *" 
+    - cron: "0 0 * * *"
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v4
-        
-      # 1. Gera a imagem SVG (Usa o Secret para autenticação)
+        uses: actions/checkout@v7
+
+      # 1. Gera a imagem SVG (GITHUB_TOKEN é emitido a cada execução e não expira)
       - name: Generate Snake SVG
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
-          github_token: ${{ secrets.ACTIONS_DEPLOY_KEY }} 
+          github_token: ${{ secrets.GITHUB_TOKEN }}
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
 
       # 2. Commit e Push SEGURO (NÃO APAGA o README.md)
       - name: Commit and Push Snake SVG
-        uses: stefanzweifel/git-auto-commit-action@v5
+        uses: stefanzweifel/git-auto-commit-action@v7
         with:
           # Define que apenas o SVG na pasta dist deve ser commitado
           file_pattern: 'dist/*.svg'
           commit_message: '🎨 Update GitHub Snake SVG'
-          # O parâmetro 'token' FOI REMOVIDO aqui para resolver o erro.
