@@ -33,8 +33,8 @@ REST APIs in PHP on MySQL and PostgreSQL, delivered within the five-month contra
 ## Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,fastapi,react,tailwind,deno,pytorch,postgres,mysql,supabase,aws,kubernetes,docker,githubactions,grafana,prometheus,sentry&perline=8&theme=dark">
-  <img src="https://skillicons.dev/icons?i=nodejs,fastapi,react,tailwind,deno,pytorch,postgres,mysql,supabase,aws,kubernetes,docker,githubactions,grafana,prometheus,sentry&perline=8&theme=light" alt="Node.js, FastAPI, React, Tailwind CSS, Deno, PyTorch, PostgreSQL, MySQL, Supabase, AWS, Kubernetes, Docker, GitHub Actions, Grafana, Prometheus, Sentry">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" width="100%" alt="Python, Claude Code, LangChain, LangGraph, Hugging Face, PyTorch, FastAPI, Node.js, React, Tailwind CSS, AWS, Kubernetes, Docker, GitHub Actions, PostgreSQL, Supabase, MySQL, Grafana, Prometheus, Sentry">
 </picture>
 
 ## Activity
